@@ -1,0 +1,35 @@
+.weather-display {
+  margin-top: 20px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  color: white;
+  backdrop-filter: blur(10px);
+}
+
+.weather-display h2 {
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-size: 28px;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+.weather-display p {
+  margin: 10px 0;
+  font-size: 20px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.weather-display .temperature {
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+.weather-display img {
+  width: 90px;
+  height: 90px;
+}

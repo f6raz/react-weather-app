@@ -1,0 +1,14 @@
+.message-loading {
+  margin-top: 20px;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+}
+
+.message-error {
+  margin-top: 20px;
+  color: #ff4c4c;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 0 0 5px #ff4c4c;
+}
